@@ -2,7 +2,7 @@ Nexus Engine can be runnable easily as a single jar file by a command prompt. *O
 
 `cd /your_path/Nexus-Engine/apps/nexus-simple`
 
-> You have to build the code from your current application directory because you want to build and package the production software not the whole project. The another modules the of project will be appended to your application as dependency modules.
+> You have to build the code from your current application directory because you want to build and package the production software not the whole project. The another modules of the project will be appended to your application as dependency modules.
 
 The following code represents how should looks like a regular build configuration in the POM file of the app. 
 https://github.com/Youama/Nexus-Engine/blob/master/apps/nexus-simple/pom.xml
