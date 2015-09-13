@@ -39,7 +39,7 @@ The packaging is easy:
 
 `mvn clean assembly:assembly`
 
-When the master branch of the project gets any code the automation tools publish a new version of the Javadoc of the project. You can do it by yourself in your local machine, but your Javadoc never will be in version control. It will be on your local machine in the */your_path/Nexus-Engine/javadoc* directory.
+When the master branch of the project gets any code the automation tools publish a new version of the Javadoc of the project. You can do it by yourself on your local machine, but your Javadoc never will be in version control. It will be on your local machine in the */your_path/Nexus-Engine/javadoc* directory.
 
 `cd /your_path/Nexus-Engine`
 
