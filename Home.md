@@ -14,5 +14,8 @@ Most of the methods and classes have Javadoc. Javadoc is generated when Buid has
 ## Specification
 Nexus Engine as a software has base rules and there are imaginations about the future functionality. These rules and thoughts are about the software design and purpose and they usually change while code also changes. So the specification is not a kind of limitation but described possibilities: https://github.com/Youama/Nexus-Engine/tree/master/etc/docs
 
+## Promotional/Landing site
+The [nexus-engine.com](http://nexus-engine.com) is the *face* of the software, nothing more.
+
 ## LICENSE
 This project/software has MIT license as you can see in the LICENSE file. It means Nexus Engine is an open source project.
