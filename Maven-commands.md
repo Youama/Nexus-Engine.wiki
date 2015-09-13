@@ -1,6 +1,6 @@
 Nexus Engine built by Maven 3 what is a package manager for Java. There are some regular and useful commands what can help in Nexus Engine development.
 
-First, all maven command can run by stand alone:
+First, all maven command can run by standalone:
 
 `mvn clean test`
 
@@ -32,7 +32,7 @@ When you don't modify the whole project but one module or app, it can be faster 
 
 The packaging is easy:
 * You never make package from the project (the main parent Maven module - *your_path/Nexus-Engine*).
-* You never make package from any module *- your_path/Nexus-Engine/modules -* because modules are kind helpers or libraries not standalone applications or softwares.
+* You never make package from any module *- your_path/Nexus-Engine/modules -* because modules are kind of helpers or libraries not standalone applications or softwares.
 * **You make packages from applications - your_path/Nexus-Engine/apps.**
 
 `cd /your_path/Nexus-Engine/apps/nexus-anyapp`
