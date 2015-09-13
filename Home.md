@@ -17,5 +17,10 @@ Nexus Engine as a software has base rules and there are imaginations about the f
 ## Promotional/Landing site
 The [nexus-engine.com](http://nexus-engine.com) is the *face* of the software, nothing more.
 
+## Contribution
+* Fork the repo
+* Make a change (unit test, or Javadoc or spelling corrections, or a new module/app)
+* Then create a pull request
+
 ## LICENSE
 This project/software has MIT license as you can see in the LICENSE file. It means Nexus Engine is an open source project.
