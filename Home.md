@@ -1,5 +1,5 @@
 <br />
->Nexus Engine is a semantic search engine implemented in Java under MIT license. The engine currently is in development stage and it doesn't have any release. The purpose of this project to develop a software what can answer basic questions without the question or answer would be pre-programmed or forced in any source code or file. It should be like Cortana or Siri but much more flexible and open source. For this nearly impossible goals this software has to contain a Crawler, a Parser, a Scheduler, WSD implementations, Lesk implementation, and a WordNet.
+> *Nexus Engine is a semantic search engine implemented in Java under MIT license. The engine currently is in development stage and it doesn't have any release. The purpose of this project to develop a software what can answer basic questions without the question or answer would be pre-programmed or forced in any source code or file. It should be like Cortana or Siri but much more flexible and open source. For this nearly impossible goals this software has to contain a Crawler, a Parser, a Scheduler, WSD implementations, Lesk implementation, and a WordNet.*
 
 ## Motivation
 
