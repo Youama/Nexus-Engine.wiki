@@ -8,7 +8,7 @@ Browse the root directory of the Nexus-Engine project what you had cloned before
 
 ![Import Nexus Engine to Eclipse](https://raw.githubusercontent.com/Youama/nexus-engine-resources/wiki/import_nexus_2.png)
 
-Now, your project has been imported. It's not necessary but useful to change the view of the project in the left bar. You can see there are modules and applications and the main Nexus module on the same level and there are hidden files what are shouldn't be hidden. May it confuse you. So let's change it.
+Now, your project has been imported. It's not necessary but useful to change the view of the project in the left bar. You can see there are modules and applications and the main Nexus module are on the same level and there are hidden files what are shouldn't be hidden. May it confuse you. So let's change it.
 
 ![Import Nexus Engine to Eclipse](https://raw.githubusercontent.com/Youama/nexus-engine-resources/wiki/import_nexus_3.png)
 
