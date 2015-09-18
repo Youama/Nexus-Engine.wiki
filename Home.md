@@ -19,7 +19,7 @@ Nexus Engine has TDD and BDD development. Most of the features have unit or func
 Most of the methods and classes have Javadoc. Javadoc is generated when Buid has been passed from the master branch on Oracle 8: [Nexus Engine API Documentation](http://youama.github.io/nexus-engine-javadoc/)
 
 ## Specification
-Nexus Engine as a software has base rules and there are imaginations about the future functionality. These rules and thoughts are about the software design and purpose and they usually change while code also changes. So the specification is not a kind of limitation but described possibilities: https://github.com/Youama/Nexus-Engine/tree/master/etc/docs
+Nexus Engine as a software has base rules and there are imaginations about the future functionality. These rules and thoughts are about the software design and purpose and they usually change while code also changes. So the specification is not a kind of limitation but described possibilities: [Nexus Engine Specification](https://github.com/Youama/Nexus-Engine/blob/master/etc/docs/specification.md)
 
 ## Promotional/Landing site
 The [nexus-engine.com](http://nexus-engine.com) is the *face* of the software, nothing more.
