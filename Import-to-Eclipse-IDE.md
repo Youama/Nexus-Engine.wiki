@@ -16,4 +16,10 @@ Click on the **arrow** in the **Project Explorer**. In the **Projects Presentati
 
 ![Import Nexus Engine to Eclipse](https://raw.githubusercontent.com/Youama/nexus-engine-resources/wiki/import_nexus_4.png)
 
+Sometimes Eclipse can not see the Maven module classes or any packages. In this case, you should rebuild the Eclipse class path loader/mapper from the Nexus-Engine's root directory by the following command:
+
+```
+mvn eclipse:eclipse
+```
+
 It's all. These are the basics of the setup Nexus as a multiple Maven module. To run tests and build it's   better to use command prompt/terminal.
